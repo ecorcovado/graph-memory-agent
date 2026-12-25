@@ -1,5 +1,10 @@
 # GraphMemory Agent
 
+[![CI](https://github.com/ecorcovado/graph-memory-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ecorcovado/graph-memory-agent/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Inference: 100% Local Ollama](https://img.shields.io/badge/Ollama-100%25%20Offline-0f3d3e.svg)](https://ollama.com/)
+
 ### An offline-first, verifiable investigation assistant for air-gapped OT/ICS incident response (Purdue Model Levels 4 → 0).
 
 A lightweight Python forensic engine that enables small, local LLMs (such as Qwen 2.5 Coder 7B or Llama 3 on Ollama) to navigate multi-hop industrial intrusion evidence without exceeding a 4K token window or leaking sensitive telemetry to third-party cloud APIs.

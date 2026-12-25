@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-memory-agent"
+version = "0.5.7"
+description = "Offline-first, verifiable graph-augmented forensic assistant for air-gapped OT/ICS and IT incident response (Ollama + NetworkX)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Edgard Corcovado" }
+]
+keywords = [
+    "dfir",
+    "ot-security",
+    "ics-security",
+    "incident-response",
+    "purdue-model",
+    "ollama",
+    "networkx",
+    "knowledge-graph",
+    "sysmon",
+    "zeek",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = [
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ecorcovado/graph-memory-agent"
+Issues = "https://github.com/ecorcovado/graph-memory-agent/issues"
+
+[project.scripts]
+graph-memory-agent = "run_agent:main"
+
+[tool.setuptools]
+py-modules = ["run_agent", "benchmark"]
+
+[tool.setuptools.packages.find]
+include = ["core*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
